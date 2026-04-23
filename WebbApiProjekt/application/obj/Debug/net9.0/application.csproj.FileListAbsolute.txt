@@ -1,0 +1,15 @@
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/bin/Debug/net9.0/application.deps.json
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/bin/Debug/net9.0/application.dll
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/bin/Debug/net9.0/application.pdb
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/bin/Debug/net9.0/domain.dll
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/bin/Debug/net9.0/domain.pdb
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/application.csproj.AssemblyReference.cache
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/application.AssemblyInfoInputs.cache
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/application.AssemblyInfo.cs
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/application.csproj.CoreCompileInputs.cache
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/applicat.45FA8C82.Up2Date
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/application.dll
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/refint/application.dll
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/application.pdb
+/Users/imraanmohamudali/Desktop/Inlämning-clean architecture api/WebbApiProjekt/application/obj/Debug/net9.0/ref/application.dll
